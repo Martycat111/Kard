@@ -1,0 +1,31 @@
+P  JOB   NFC-business-card-PCB                                                  
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(U1-FD-Pad4)                                          
+317GND              I2C   -1    D0394PA00X+067488Y-022835X0669Y0669R270 S0      
+327GND              C1    -2          A01X+060444Y-028258X0354Y0374R000 S2      
+327GND              R1    -2          A01X+059814Y-029246X0315Y0374R180 S2      
+327GND              NFC IC-2          A01X+065528Y-028362X0157Y0087R180 S2      
+327M0000            NFC IC-4          A01X+065291Y-028126X0087Y0157R180 S2      
+327NET-(D1-K)       R1    -1          A01X+060464Y-029246X0315Y0374R180 S2      
+327NET-(D1-K)       LED   -1          A01X+061443Y-028362X0384Y0551R000 S2      
+317NET-(J1-PIN_3)   VIA        MD0118PA00X+063448Y-028037X0236Y0000R000 S3      
+317NET-(J1-PIN_3)   I2C   -3    D0394PA00X+069488Y-022835X0669Y0000R270 S0      
+327NET-(J1-PIN_3)   NFC IC-5          A01X+065055Y-028165X0157Y0087R180 S2      
+317NET-(J1-PIN_4)   VIA        MD0118PA00X+063976Y-027953X0236Y0000R000 S3      
+317NET-(J1-PIN_4)   I2C   -4    D0394PA00X+070488Y-022835X0669Y0000R270 S0      
+327NET-(J1-PIN_4)   NFC IC-3          A01X+065528Y-028165X0157Y0087R180 S2      
+327NET-(U1-LA)      AE1   -1          A01X+060720Y-031571X0295Y0118R270 S2      
+327NET-(U1-LA)      NFC IC-1          A01X+065528Y-028559X0157Y0087R180 S2      
+317NET-(U1-LB)      VIA        MD0118PA00X+065291Y-029937X0236Y0000R000 S3      
+317NET-(U1-LB)      AE1   -2    D0118PA00X+061220Y-033071X0318Y0318R000 S0      
+327NET-(U1-LB)      NFC IC-8          A01X+065291Y-028598X0087Y0157R180 S2      
+317VBUS             I2C   -2    D0394PA00X+068488Y-022835X0669Y0000R270 S0      
+327VBUS             C1    -1          A01X+059834Y-028258X0354Y0374R000 S2      
+327VBUS             LED   -2          A01X+062181Y-028362X0384Y0551R000 S2      
+327VBUS             NFC IC-6          A01X+065055Y-028362X0157Y0087R180 S2      
+327VBUS             NFC IC-7          A01X+065055Y-028559X0157Y0087R180 S2      
+999                                                                             
